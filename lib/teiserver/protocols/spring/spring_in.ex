@@ -893,7 +893,7 @@ defmodule Teiserver.Protocols.SpringIn do
                 game_name: game_name,
 		ip:
 		  case state.username do
-		    "spadsbot" -> "34.23.7.110"
+		    "spadsbot" -> "136.108.79.122"
 		    "Tetrisbot" -> "128.140.15.49"
 		    _ -> client.ip
 		  end

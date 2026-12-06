@@ -1,4 +1,7 @@
 # Teiserver
+
+**Independent Modded BAR deployment:** See the [operator handover and linked component repositories](https://github.com/RandomGuyJunior/DevelopmentEnvironment/blob/main/HANDOVER.md) for installation order, portability requirements and known limitations.
+
 [![Build and test](https://github.com/beyond-all-reason/teiserver/actions/workflows/tests.yml/badge.svg?branch=master)](https://github.com/beyond-all-reason/teiserver/actions/workflows/tests.yml)
 
 An Elixir middleware server for [Beyond all Reason](https://www.beyondallreason.info/). Currently implementing the Spring protocol but with work being done on a new protocol [Tachyon](https://github.com/beyond-all-reason/tachyon). You are welcome to use this for other games though at this stage it is quite tightly coupled to BAR.
